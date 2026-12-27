@@ -107,6 +107,7 @@ A `unit` can be:
 | `useBaseInstead`       | Use the base cardinal number instead.                                                                  | `es`,`hu`,`pt`    |
 | `useBaseException`     | Specify with which unit (1 to 9) you don't want to use the base, and instead use the regular behavior. | `es`,`hu`,`pt`    |
 | `avoidPrefixException` | Units not using the base cardinal number prefix for unit 1.                                            | `id`,`tr`,`it`    |
+| `prefixForms`          | Replacements for the last word of the number immediately before this unit.                             | `fr`              |
 | `avoidInNumberPlural`  | Units not using the plural form with trailing numbers other than 0.                                    | `fr`              |
 | `restrictedPlural`     | Plural only for 3 to 10. Singular if >= 11.                                                            | `ar`              |
 | `useSingularEnding`    | Use singular form for numbers ending with 1.                                                           | `uk`              |

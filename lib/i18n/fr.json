@@ -41,6 +41,10 @@
     },
     {
       "singular": "mille",
+      "prefixForms": {
+        "cents": "cent",
+        "quatre-vingts": "quatre-vingt"
+      },
       "avoidPrefixException": [1]
     },
     {

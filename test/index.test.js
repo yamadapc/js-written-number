@@ -370,6 +370,15 @@ describe("written-number", function () {
       writtenNumber(242).should.equal("deux cent quarante-deux");
     });
 
+    it("keeps cent and quatre-vingt singular before mille", function () {
+      writtenNumber(80000).should.equal("quatre-vingt mille");
+      writtenNumber(200000).should.equal("deux cent mille");
+      writtenNumber(280080).should.equal("deux cent quatre-vingt mille quatre-vingts");
+      writtenNumber(203000).should.equal("deux cent trois mille");
+      writtenNumber(80000000).should.equal("quatre-vingts millions");
+      writtenNumber(200000000).should.equal("deux cents millions");
+    });
+
     it("correctly converts numbers > 1000", function () {
       writtenNumber(1234).should.equal("mille deux cent trente-quatre");
       writtenNumber(4000).should.equal("quatre mille");
